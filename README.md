@@ -23,12 +23,6 @@ Full Stack Developer passionate about building scalable and user-focused applica
 * 📚 **Library Management System** — Web & mobile library solution
 * 💊 **Medicine Reminder App** — Smart medicine scheduling app
 
-## 📈 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=SajalKaundal\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SajalKaundal\&layout=compact\&theme=tokyonight)
-
 ## 🤝 Connect
 
 * 💼 LinkedIn: https://linkedin.com/in/sajalkaundal
