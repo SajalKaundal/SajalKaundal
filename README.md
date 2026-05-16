@@ -1,75 +1,38 @@
-# Hi there, I'm SajalKaundal 👋
+# Hi, I'm Sajal Kaundal 👋
 
-Welcome to my GitHub profile! I'm a passionate developer committed to building impactful software and contributing to the open-source community.
+Full Stack Developer passionate about building scalable and user-focused applications.
 
 ## 🚀 About Me
 
-I'm dedicated to writing clean, maintainable code and solving complex problems through innovative software solutions. I believe in continuous learning and sharing knowledge with the community.
+* 💻 MCA student and software developer
+* 🔨 Building full stack web and mobile applications
+* 🌱 Exploring backend architecture, AI integration, and system design
+* ⚡ Interested in solving real-world problems through technology
 
-- 🔭 Always exploring new technologies and frameworks
-- 🌱 Committed to personal and professional growth
-- 💬 Happy to collaborate on interesting projects
-- 📧 Open to connecting and discussing ideas
-- ⚡ Fun fact: I'm passionate about creating elegant solutions to challenging problems
+## 🛠 Tech Stack
 
-## 💻 Technical Skills
+**Frontend:** React, HTML, CSS, Tailwind CSS
+**Backend:** Node.js, Express.js, Spring Boot
+**Database:** MongoDB, MySQL
+**Languages:** JavaScript, Java, Python, SQL
+**Tools:** Git, GitHub, Firebase, Docker
 
-### Languages
-- JavaScript/TypeScript
-- Python
-- Java
-- HTML/CSS
-- SQL
+## 📌 Projects
 
-### Tools & Technologies
-- Git & GitHub
-- Docker
-- RESTful APIs
-- Databases (SQL & NoSQL)
-- Version Control
+* 🚑 **LocalServe** — Local service-provider platform
+* 📚 **Library Management System** — Web & mobile library solution
+* 💊 **Medicine Reminder App** — Smart medicine scheduling app
 
-### Specializations
-- Full Stack Development
-- Open Source Contribution
-- Problem Solving
-- Code Review & Collaboration
+## 📈 GitHub Stats
 
-## 📈 GitHub Statistics
+![Stats](https://github-readme-stats.vercel.app/api?username=SajalKaundal\&show_icons=true\&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SajalKaundal&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SajalKaundal\&layout=compact\&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SajalKaundal&layout=compact&theme=radical)
+## 🤝 Connect
 
-## 🏆 Featured Projects
+* 💼 LinkedIn: https://linkedin.com/in/sajalkaundal
+* 🌐 Portfolio: https://sajalkaundal.com
+* 📧 Email: sajal4242kaundal@gmail.com
 
-Here are some of my notable projects:
-
-- **[Project Name](https://github.com/SajalKaundal/project-name)** - Brief description of what this project does
-- **[Another Project](https://github.com/SajalKaundal/another-project)** - What makes this project special
-- **[Awesome Repo](https://github.com/SajalKaundal/awesome-repo)** - Key features and technologies used
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating, learning, and growing together. Feel free to reach out!
-
-- 💼 [LinkedIn](https://linkedin.com/in/sajalkaundal)
-- 🐦 [Twitter](https://twitter.com/sajalkaundal)
-- 📧 Email: your.email@example.com
-- 🌐 Portfolio: [sajalkaundal.com](https://sajalkaundal.com)
-
-## 💡 What I'm Currently Working On
-
-- Contributing to open-source projects
-- Learning new technologies and frameworks
-- Building projects that solve real-world problems
-- Improving my development skills
-
-## 📚 Recent Blog Posts & Articles
-
-<!-- BLOG-POST-LIST:START -->
-<!-- Add your recent blog posts here -->
-<!-- BLOG-POST-LIST:END -->
-
----
-
-⭐ *If you find my work interesting, feel free to star some of my repositories and follow for more updates!*
+⭐ Always learning, building, and improving.
