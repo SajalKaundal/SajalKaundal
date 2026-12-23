@@ -2,7 +2,7 @@
 
 **Full Stack Developer | React, Next.js, TypeScript, Node.js**
 
-I am an MCA student and full stack developer who builds web applications from user interface to database. My recent work includes a service marketplace, a food ordering platform and CMS-driven websites. I am currently focused on backend architecture, system design and AI integration.
+I am a full stack developer who builds web applications from user interface to database. My recent work includes a service marketplace, a food ordering platform and CMS-driven websites. I am currently focused on backend architecture, system design and AI integration.
 
 [LinkedIn](https://linkedin.com/in/sajalkaundal) | [Email](mailto:sajal4242kaundal@gmail.com)
 
